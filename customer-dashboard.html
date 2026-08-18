@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Dashboard | HrHub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dashboard-body">
+    <div class="dashboard-layout">
+        <aside class="dashboard-sidebar">
+            <div class="sidebar-logo" style="display:flex; align-items:center;"><img src="logo_0020.webp" alt="HrHub Logo" style="height: 48px; width: auto; object-fit: contain;"></div>
+            <nav class="sidebar-nav">
+                <a href="#" class="sidebar-link active" data-target="section-profile">My Profile</a>
+                <a href="#" class="sidebar-link" data-target="section-applications">Applications</a>
+                <a href="#" class="sidebar-link" data-target="section-messages">Messages</a>
+                <a href="login.html" class="sidebar-link">Logout</a>
+            </nav>
+        </aside>
+        <main class="dashboard-main">
+            <header class="dashboard-header">
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <button class="mobile-sidebar-toggle" aria-label="Toggle menu">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                    </button>
+                    <h2>Welcome, Customer</h2>
+                </div>
+                <button class="btn-primary">Upload Resume</button>
+            </header>
+            <div class="dashboard-content">
+                
+                <!-- Profile Tab -->
+                <div id="section-profile" class="tab-section active">
+                    <div class="dashboard-grid">
+                        <div class="stat-card">
+                            <h3>Profile Completion</h3>
+                            <div class="value">85%</div>
+                        </div>
+                    </div>
+                    
+                    <div class="panel-form">
+                        <h3>Personal Details</h3>
+                        <form>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label>Full Name</label>
+                                    <input type="text" value="Customer User">
+                                </div>
+                                <div class="form-group">
+                                    <label>Email Address</label>
+                                    <input type="email" value="customer@example.com">
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone Number</label>
+                                    <input type="tel" placeholder="+1 (555) 000-0000">
+                                </div>
+                                <div class="form-group">
+                                    <label>Location</label>
+                                    <input type="text" placeholder="e.g. New York, NY">
+                                </div>
+                                <div class="form-group full">
+                                    <label>Professional Headline</label>
+                                    <input type="text" placeholder="e.g. Senior Frontend Developer">
+                                </div>
+                            </div>
+                            <button type="button" class="btn-primary">Update Profile</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Applications Tab -->
+                <div id="section-applications" class="tab-section">
+                    <div class="dashboard-grid">
+                        <div class="stat-card">
+                            <h3>Applications Submitted</h3>
+                            <div class="value">3</div>
+                        </div>
+                        <div class="stat-card">
+                            <h3>Interviews Scheduled</h3>
+                            <div class="value">1</div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-table-container">
+                        <h3>Your Active Applications</h3>
+                        <table class="dashboard-table">
+                            <thead>
+                                <tr>
+                                    <th>Role</th>
+                                    <th>Location</th>
+                                    <th>Date Applied</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Senior Full Stack Engineer</td>
+                                    <td>Remote (US/Canada)</td>
+                                    <td>Aug 10, 2026</td>
+                                    <td><span class="status-badge review">Under Review</span></td>
+                                    <td><button class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Withdraw</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Product Designer</td>
+                                    <td>New York / Hybrid</td>
+                                    <td>Aug 05, 2026</td>
+                                    <td><span class="status-badge approved">Interviewing</span></td>
+                                    <td><button class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Details</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="dashboard-table-container" style="margin-top: 2rem;">
+                        <h3>Recommended Roles For You</h3>
+                        <table class="dashboard-table">
+                            <thead>
+                                <tr>
+                                    <th>Role</th>
+                                    <th>Department</th>
+                                    <th>Match</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Growth Marketing Lead</td>
+                                    <td>Marketing</td>
+                                    <td><span style="color: #10b981; font-weight: 600;">92% Match</span></td>
+                                    <td><button class="btn-primary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Quick Apply</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Messages Tab -->
+                <div id="section-messages" class="tab-section">
+                    <div class="inbox-container">
+                        <div class="inbox-sidebar">
+                            <div class="inbox-header">Conversations</div>
+                            <div class="message-list">
+                                <div class="message-item active">
+                                    <h4>Sarah Jenkins (HR)</h4>
+                                    <p>Can you provide availability for next week?</p>
+                                </div>
+                                <div class="message-item">
+                                    <h4>Alex Rivera (Tech Lead)</h4>
+                                    <p>Thanks for completing the assessment.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="inbox-content">
+                            <div class="chat-header">
+                                <h3>Sarah Jenkins</h3>
+                                <p>Human Resources • Online</p>
+                            </div>
+                            <div class="chat-history">
+                                <div class="chat-bubble received">
+                                    Hi there! We reviewed your application for the Senior Full Stack role.
+                                </div>
+                                <div class="chat-bubble received">
+                                    Can you provide some availability for a quick 30-min call next week?
+                                </div>
+                                <div class="chat-bubble sent">
+                                    Hello Sarah! Yes, I am free on Tuesday or Thursday after 2 PM EST.
+                                </div>
+                            </div>
+                            <div class="chat-input">
+                                <input type="text" placeholder="Type a message...">
+                                <button class="btn-primary">Send</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+

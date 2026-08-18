@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | HrHub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dashboard-body">
+    <div class="dashboard-layout">
+        <aside class="dashboard-sidebar">
+            <div class="sidebar-logo" style="display:flex; align-items:center;"><img src="logo_0020.webp" alt="HrHub Logo" style="height: 48px; width: auto; object-fit: contain;"></div>
+            <nav class="sidebar-nav">
+                <a href="#" class="sidebar-link active" data-target="section-overview">Overview</a>
+                <a href="#" class="sidebar-link" data-target="section-users">Users</a>
+                <a href="#" class="sidebar-link" data-target="section-settings">Settings</a>
+                <a href="login.html" class="sidebar-link">Logout</a>
+            </nav>
+        </aside>
+        <main class="dashboard-main">
+            <header class="dashboard-header">
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <button class="mobile-sidebar-toggle" aria-label="Toggle menu">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                    </button>
+                    <h2>Welcome, Admin</h2>
+                </div>
+                <button class="btn-primary">Create Report</button>
+            </header>
+            <div class="dashboard-content">
+                
+                <!-- Overview Tab -->
+                <div id="section-overview" class="tab-section active">
+                    <div class="dashboard-grid">
+                        <div class="stat-card">
+                            <h3>Total Users</h3>
+                            <div class="value">1,248</div>
+                        </div>
+                        <div class="stat-card">
+                            <h3>Active Jobs</h3>
+                            <div class="value">24</div>
+                        </div>
+                        <div class="stat-card">
+                            <h3>Pending Applications</h3>
+                            <div class="value">156</div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-table-container">
+                        <h3>Recent Applications</h3>
+                        <table class="dashboard-table">
+                            <thead>
+                                <tr>
+                                    <th>Candidate Name</th>
+                                    <th>Role Applied</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Sarah Jenkins</td>
+                                    <td>Senior Full Stack Engineer</td>
+                                    <td>Aug 18, 2026</td>
+                                    <td><span class="status-badge review">Under Review</span></td>
+                                    <td><button class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Review</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Michael Chen</td>
+                                    <td>Product Designer</td>
+                                    <td>Aug 17, 2026</td>
+                                    <td><span class="status-badge pending">Pending</span></td>
+                                    <td><button class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Review</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Emily Davis</td>
+                                    <td>Growth Marketing Lead</td>
+                                    <td>Aug 15, 2026</td>
+                                    <td><span class="status-badge approved">Interviewing</span></td>
+                                    <td><button class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Review</button></td>
+                                </tr>
+                                <tr>
+                                    <td>James Wilson</td>
+                                    <td>Backend Engineer</td>
+                                    <td>Aug 14, 2026</td>
+                                    <td><span class="status-badge rejected">Rejected</span></td>
+                                    <td><button class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Review</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Users Tab -->
+                <div id="section-users" class="tab-section">
+                    <div class="dashboard-table-container">
+                        <h3>Platform Users</h3>
+                        <table class="dashboard-table">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Role</th>
+                                    <th>Join Date</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Alex Rivera</td>
+                                    <td>alex@example.com</td>
+                                    <td><span class="status-badge approved">Customer</span></td>
+                                    <td>Jan 10, 2026</td>
+                                    <td><button class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Edit</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Sam Chen</td>
+                                    <td>sam@example.com</td>
+                                    <td><span class="status-badge review">Admin</span></td>
+                                    <td>Feb 05, 2026</td>
+                                    <td><button class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Edit</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Settings Tab -->
+                <div id="section-settings" class="tab-section">
+                    <div class="panel-form">
+                        <h3>Global Platform Settings</h3>
+                        <form>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label>Company Name</label>
+                                    <input type="text" value="HrHub Inc.">
+                                </div>
+                                <div class="form-group">
+                                    <label>Support Email</label>
+                                    <input type="email" value="support@hrhub.com">
+                                </div>
+                                <div class="form-group full">
+                                    <label>Maintenance Mode</label>
+                                    <select>
+                                        <option>Off - System Operational</option>
+                                        <option>On - Show Maintenance Screen</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button type="button" class="btn-primary">Save Configuration</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
