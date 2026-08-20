@@ -1,12 +1,12 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services | Talent Acquisition</title>
-    <meta name="description" content="Talent Acquisition Solutions Built Around Your Business.">
+    <title>Services | Stackly</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
@@ -14,63 +14,52 @@
     <nav class="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">
-                <img src="logo_0020.webp" alt="HrHub Logo" style="height: 48px; width: auto; object-fit: contain;">
+                <img src="logo_0020.webp" alt="Stackly Logo" style="height: 48px; width: auto; object-fit: contain;">
             </a>
             <div class="nav-links">
-                <a href="index.html">HOME <span>+</span></a>
+                <a href="index.html">HOME <span></span></a>
                 <a href="about.html">ABOUT US</a>
-                <a href="blog.html">BLOG <span>+</span></a>
-                <a href="services.html" class="active">SERVICES <span>+</span></a>
-                <a href="careers.html">CAREERS <span>+</span></a>
+                <a href="blog.html">BLOG <span></span></a>
+                <a href="services.html" class="active">SERVICES <span></span></a>
+                <a href="careers.html">CAREERS <span></span></a>
                 <a href="contact.html">CONTACT US</a>
+            
+            <a href="login.html" class="btn-primary nav-btn">
+                    LOGIN
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </a>
             </div>
-            <a href="index.html#roles" class="btn-primary nav-btn">
-                LOGIN
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-            </a>
+            
             <button class="mobile-menu-btn" aria-label="Toggle menu">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
             </button>
         </div>
     </nav>
-
-    <!-- 1. Hero Section -->
+    <!-- 1. Hero -->
     <header class="hero">
         <div class="hero-slider">
-            <div class="hero-slide active" style="background-image: url('hero-services.jpg');"></div>
+            <div class="hero-slide active" style="background-image: url('hero-services.webp');"></div>
         </div>
         <div class="hero-overlay"></div>
         <div class="hero-content">
             <div class="eyebrow">
-                <span class="eyebrow-text">Our Services</span>
+                <span class="eyebrow-text">What We Do</span>
                 <span class="eyebrow-line"></span>
             </div>
-            <h1 class="hero-title">Find the Right Talent. Build the Right Future.</h1>
-            <p class="hero-subtitle" style="margin: 0 auto 2.5rem auto; text-align: center;">Our talent acquisition solutions help organizations attract, identify, and hire exceptional professionals who bring the skills, experience, and potential needed to drive long-term growth.</p>
+            <h1 class="hero-title">Our <span class="text-gradient">Services</span></h1>
+            <p class="hero-subtitle">We provide comprehensive talent acquisition solutions designed to scale with your business. From executive search to dedicated engineering strike teams.</p>
             <div class="hero-actions">
-                <a href="#core-services" class="btn-primary large">Hire Top Talent</a>
-                <a href="#strategy" class="btn-secondary">Explore Our Solutions</a>
+                <a href="404.html" class="btn-primary large">Explore Services</a>
             </div>
         </div>
     </header>
 
-    <!-- 2. Services Introduction -->
-    <section class="section bg-darker text-center">
+    <section class="section">
         <div class="container">
-            <h2 class="section-title">Talent Acquisition Solutions Built Around Your Business</h2>
-            <p class="mission-text" style="font-size: 1.5rem; color: var(--text-muted); max-width: 900px; margin: 0 auto;">Finding exceptional talent requires more than posting a job. We combine <span class="highlight">recruitment expertise</span>, <span class="highlight">market intelligence</span>, <span class="highlight">technology</span>, and a <span class="highlight">people-first approach</span> to create hiring strategies aligned with your business goals.</p>
-        </div>
-    </section>
-
-    <!-- 3. Core Services -->
-    <section id="core-services" class="section">
-        <div class="container text-center">
-            <h2 class="section-title">End-to-End Talent Acquisition Services</h2>
-            <p class="section-subtitle">Comprehensive recruitment solutions tailored to your unique workforce requirements.</p>
-            
-            <div class="cards-grid">
+            <h2 class="section-title text-center">What We Offer</h2>
+            <div class="grid cards-grid">
                 <div class="card">
-                    <div class="card-icon" style="color:var(--primary-blue); font-weight:800; font-size:2rem; font-family:var(--font-heading);">01.</div>
+                    <div class="card-icon" style="color:var(--primary-blue); font-size:2rem; font-family:var(--font-heading);">01.</div>
                     <h3>Permanent Recruitment</h3>
                     <p>Find qualified professionals for full-time positions across multiple industries and business functions.</p>
                 </div>
@@ -245,7 +234,7 @@
             <h2 class="section-title">Your Strategic Talent Acquisition Partner</h2>
             <div class="perks-grid text-left" style="margin-top: 4rem;">
                 <div class="perk-item">
-                    <div class="perk-icon">🎯</div>
+                    <div class="perk-icon"><i class="fa-solid fa-bullseye"></i></div>
                     <h3>Industry-focused expertise</h3>
                 </div>
                 <div class="perk-item">
@@ -253,27 +242,27 @@
                     <h3>Extensive talent networks</h3>
                 </div>
                 <div class="perk-item">
-                    <div class="perk-icon">⚙️</div>
+                    <div class="perk-icon"><i class="fa-solid fa-gear"></i></div>
                     <h3>Customized hiring strategies</h3>
                 </div>
                 <div class="perk-item">
-                    <div class="perk-icon">⚡</div>
+                    <div class="perk-icon"><i class="fa-solid fa-bolt"></i></div>
                     <h3>Faster candidate sourcing</h3>
                 </div>
                 <div class="perk-item">
-                    <div class="perk-icon">📊</div>
+                    <div class="perk-icon"><i class="fa-solid fa-chart-bar"></i></div>
                     <h3>Data-driven recruitment</h3>
                 </div>
                 <div class="perk-item">
-                    <div class="perk-icon">👥</div>
+                    <div class="perk-icon"><i class="fa-solid fa-users"></i></div>
                     <h3>Dedicated specialists</h3>
                 </div>
                 <div class="perk-item">
-                    <div class="perk-icon">🤝</div>
+                    <div class="perk-icon"><i class="fa-solid fa-handshake"></i></div>
                     <h3>Strong candidate engagement</h3>
                 </div>
                 <div class="perk-item">
-                    <div class="perk-icon">⭐</div>
+                    <div class="perk-icon"><i class="fa-solid fa-star"></i></div>
                     <h3>Quality-focused hiring</h3>
                 </div>
             </div>
@@ -310,14 +299,14 @@
         <div class="container">
             <h2 class="section-title">Talent Expertise Across Industries</h2>
             <div class="tech-grid" style="margin-top: 4rem;">
-                <div class="tech-item glass-panel"><h3>💻 IT</h3></div>
+                <div class="tech-item glass-panel"><h3><i class="fa-solid fa-laptop"></i> IT</h3></div>
                 <div class="tech-item glass-panel"><h3>🏦 Finance</h3></div>
-                <div class="tech-item glass-panel"><h3>🏥 Healthcare</h3></div>
+                <div class="tech-item glass-panel"><h3><i class="fa-solid fa-hospital"></i> Healthcare</h3></div>
                 <div class="tech-item glass-panel"><h3>🏭 Manufacturing</h3></div>
                 <div class="tech-item glass-panel"><h3>🛒 Retail</h3></div>
                 <div class="tech-item glass-panel"><h3>🎓 Education</h3></div>
                 <div class="tech-item glass-panel"><h3>🚚 Logistics</h3></div>
-                <div class="tech-item glass-panel"><h3>⚙️ Engineering</h3></div>
+                <div class="tech-item glass-panel"><h3><i class="fa-solid fa-gear"></i> Engineering</h3></div>
                 <div class="tech-item glass-panel"><h3>⚖️ Professional</h3></div>
             </div>
         </div>
@@ -338,14 +327,14 @@
             <div class="container">
                 <div class="footer-grid">
                     <div class="footer-brand">
-                        <div class="footer-logo">
-                            <img src="logo_0020.webp" alt="HrHub Logo" style="height: 48px; width: auto; object-fit: contain;">
-                        </div>
+                        <a href="404.html" class="footer-logo" style="text-decoration:none;">
+                            <img src="logo_0020.webp" alt="Stackly Logo" style="height: 48px; width: auto; object-fit: contain;">
+                        </a>
                         <p class="footer-desc">Building the future of human resources, one line of code at a time. Join us on our mission to change how the world works.</p>
                         <div class="social-links">
-                            <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
-                            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
-                            <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+                            <a href="404.html" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+                            <a href="404.html" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                            <a href="404.html" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
                         </div>
                     </div>
                     
@@ -359,10 +348,10 @@
                     
                     <div class="footer-links-group">
                         <h4>Careers</h4>
-                        <a href="index.html#roles">Open Roles</a>
-                        <a href="#">Internships</a>
-                        <a href="#">Life at HrHub</a>
-                        <a href="#">Benefits</a>
+                        <a href="404.html">Open Roles</a>
+                        <a href="404.html">Internships</a>
+                        <a href="404.html">Life at Stackly</a>
+                        <a href="404.html">Benefits</a>
                     </div>
 
                     <div class="footer-newsletter">
@@ -376,20 +365,28 @@
                 </div>
                 
                 <div class="footer-legal">
-                    <p class="copyright">© 2026 HrHub Inc. All rights reserved.</p>
+                    <p class="copyright">© 2026 Stackly Inc. All rights reserved.</p>
                     <div class="legal-links">
-                        <a href="#">Privacy Policy</a>
-                        <a href="#">Terms of Service</a>
-                        <a href="#">Cookie Policy</a>
+                        <a href="404.html">Privacy Policy</a>
+                        <a href="404.html">Terms of Service</a>
+                        <a href="404.html">Cookie Policy</a>
                     </div>
                 </div>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=4"></script>
 </body>
 </html>
+
+
+
+
+
+
+
+
 
 
 

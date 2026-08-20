@@ -1,12 +1,12 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Careers | Talent Acquisition</title>
-    <meta name="description" content="Build Your Career With Us at HrHub.">
+    <title>Careers | Stackly</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
@@ -14,65 +14,53 @@
     <nav class="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">
-                <img src="logo_0020.webp" alt="HrHub Logo" style="height: 48px; width: auto; object-fit: contain;">
+                <img src="logo_0020.webp" alt="Stackly Logo" style="height: 48px; width: auto; object-fit: contain;">
             </a>
             <div class="nav-links">
-                <a href="index.html">HOME <span>+</span></a>
+                <a href="index.html">HOME <span></span></a>
                 <a href="about.html">ABOUT US</a>
-                <a href="blog.html">BLOG <span>+</span></a>
-                <a href="services.html">SERVICES <span>+</span></a>
-                <a href="careers.html" class="active">CAREERS <span>+</span></a>
+                <a href="blog.html">BLOG <span></span></a>
+                <a href="services.html">SERVICES <span></span></a>
+                <a href="careers.html" class="active">CAREERS <span></span></a>
                 <a href="contact.html">CONTACT US</a>
+            
+            <a href="login.html" class="btn-primary nav-btn">
+                    LOGIN
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </a>
             </div>
-            <a href="index.html#roles" class="btn-primary nav-btn">
-                LOGIN
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-            </a>
+            
             <button class="mobile-menu-btn" aria-label="Toggle menu">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
             </button>
         </div>
     </nav>
-
-    <!-- 1. Hero Section -->
+    <!-- 1. Hero -->
     <header class="hero">
         <div class="hero-slider">
-            <div class="hero-slide active" style="background-image: url('hero-careers.jpg');"></div>
+            <div class="hero-slide active" style="background-image: url('hero-careers.webp');"></div>
         </div>
         <div class="hero-overlay"></div>
         <div class="hero-content">
             <div class="eyebrow">
-                <span class="eyebrow-text">Join Our Team</span>
+                <span class="eyebrow-text">Join the team</span>
                 <span class="eyebrow-line"></span>
             </div>
-            <h1 class="hero-title">Build Your Career With Us</h1>
-            <p class="hero-subtitle" style="margin: 0 auto 2.5rem auto; text-align: center;">We are looking for passionate, innovative, and driven professionals to join our mission of transforming the future of talent acquisition.</p>
+            <h1 class="hero-title">Join <span class="text-gradient">Us</span></h1>
+            <p class="hero-subtitle">We are looking for visionary builders who are ready to do the absolute best work of their careers. Come solve the hardest problems with an elite team.</p>
             <div class="hero-actions">
-                <a href="#open-positions" class="btn-primary large">View Open Positions</a>
-                <a href="#culture" class="btn-secondary">Explore Our Culture</a>
+                <a href="404.html" class="btn-primary large">View Open Positions</a>
             </div>
         </div>
     </header>
 
-    <!-- 2. Our Culture & Values -->
-    <section id="culture" class="section bg-darker text-center">
+    <section class="section">
         <div class="container">
-            <h2 class="section-title">Our Culture & Values</h2>
-            <p class="section-subtitle">We believe that a great workplace is built on trust, continuous learning, and a shared passion for making a difference.</p>
-            
-            <div class="cards-grid" style="margin-top: 4rem;">
-                <div class="card glass-panel">
-                    <div class="card-icon" style="color:var(--primary-blue); font-size:2.5rem; margin-bottom: 1rem;">💡</div>
-                    <h3>Innovation First</h3>
-                    <p>We encourage creative thinking and bold ideas. We are always looking for better, smarter ways to solve complex challenges.</p>
+            <h2 class="section-title text-center">Life at Stackly</h2>
+            <p class="lead-text text-center">We believe in a culture of collaboration, continuous learning, and mutual respect. We support each other, and celebrate collective success.</p>
                 </div>
                 <div class="card glass-panel">
-                    <div class="card-icon" style="color:var(--primary-blue); font-size:2.5rem; margin-bottom: 1rem;">🤝</div>
-                    <h3>Collaboration</h3>
-                    <p>Great things are never done by one person. We win together, support each other, and celebrate collective success.</p>
-                </div>
-                <div class="card glass-panel">
-                    <div class="card-icon" style="color:var(--primary-blue); font-size:2.5rem; margin-bottom: 1rem;">📈</div>
+                    <div class="card-icon" style="color:var(--primary-blue); font-size:2.5rem; margin-bottom: 1rem;"><i class="fa-solid fa-chart-line"></i></div>
                     <h3>Continuous Growth</h3>
                     <p>We invest heavily in the professional and personal development of our team members. Your growth is our priority.</p>
                 </div>
@@ -83,30 +71,30 @@
     <!-- 3. Why Join Us (Perks) -->
     <section class="section text-center">
         <div class="container">
-            <h2 class="section-title">Why Join HrHub</h2>
+            <h2 class="section-title">Why Join Stackly</h2>
             <div class="perks-grid text-left" style="margin-top: 4rem;">
                 <div class="perk-item">
-                    <div class="perk-icon">🏥</div>
+                    <div class="perk-icon"><i class="fa-solid fa-hospital"></i></div>
                     <h3>Comprehensive Health</h3>
                     <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Top-tier medical, dental, and vision coverage for you and your dependents.</p>
                 </div>
                 <div class="perk-item">
-                    <div class="perk-icon">🌍</div>
+                    <div class="perk-icon"><i class="fa-solid fa-earth-americas"></i></div>
                     <h3>Work from Anywhere</h3>
                     <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Flexible remote work options to help you balance life and career.</p>
                 </div>
                 <div class="perk-item">
-                    <div class="perk-icon">📚</div>
+                    <div class="perk-icon"><i class="fa-solid fa-book"></i></div>
                     <h3>Learning Stipend</h3>
                     <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Annual budget for courses, conferences, and professional development.</p>
                 </div>
                 <div class="perk-item">
-                    <div class="perk-icon">🏖️</div>
+                    <div class="perk-icon"><i class="fa-solid fa-umbrella-beach"></i></div>
                     <h3>Unlimited PTO</h3>
                     <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Take the time you need to recharge, travel, and spend time with family.</p>
                 </div>
                 <div class="perk-item">
-                    <div class="perk-icon">💰</div>
+                    <div class="perk-icon"><i class="fa-solid fa-sack-dollar"></i></div>
                     <h3>Competitive Equity</h3>
                     <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">We want you to share in the long-term success and growth of the company.</p>
                 </div>
@@ -119,14 +107,14 @@
         </div>
     </section>
 
-    <!-- 4. Life at HrHub -->
+    <!-- 4. Life at Stackly -->
     <section class="section bg-darker">
         <div class="container split-layout">
             <div class="split-visual">
-                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Life at HrHub" class="glass-panel" style="width:100%; border-radius:24px;">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Life at Stackly" class="glass-panel" style="width:100%; border-radius:24px;">
             </div>
             <div class="split-content">
-                <h2 class="section-title">Life at HrHub</h2>
+                <h2 class="section-title">Life at Stackly</h2>
                 <p class="lead-text">Our office is more than just a place to work. It's a hub of creativity, energy, and collaboration.</p>
                 <p style="color: var(--text-muted); margin-bottom: 2rem;">Whether we are brainstorming the next big feature, enjoying a team lunch, or participating in a company hackathon, we make sure that every day is engaging and fulfilling. We foster an environment where you can bring your authentic self to work.</p>
                 <a href="#open-positions" class="btn-secondary">Join Our Team</a>
@@ -147,7 +135,7 @@
                         <h3 style="margin-bottom: 0.5rem; font-size: 1.5rem;">Senior Technical Recruiter</h3>
                         <p style="color: var(--text-muted);">Engineering • Full-Time • Remote (US)</p>
                     </div>
-                    <a href="#apply" class="btn-primary" style="padding: 0.75rem 2rem;">Apply Now</a>
+                    <a href="404.html" class="btn-primary" style="padding: 0.75rem 2rem;">Apply Now</a>
                 </div>
 
                 <div class="glass-panel" style="display: flex; justify-content: space-between; align-items: center; padding: 2rem; border-radius: 16px;">
@@ -155,7 +143,7 @@
                         <h3 style="margin-bottom: 0.5rem; font-size: 1.5rem;">Talent Sourcing Specialist</h3>
                         <p style="color: var(--text-muted);">Operations • Full-Time • New York / Hybrid</p>
                     </div>
-                    <a href="#apply" class="btn-primary" style="padding: 0.75rem 2rem;">Apply Now</a>
+                    <a href="404.html" class="btn-primary" style="padding: 0.75rem 2rem;">Apply Now</a>
                 </div>
 
                 <div class="glass-panel" style="display: flex; justify-content: space-between; align-items: center; padding: 2rem; border-radius: 16px;">
@@ -163,7 +151,7 @@
                         <h3 style="margin-bottom: 0.5rem; font-size: 1.5rem;">HR Analytics Consultant</h3>
                         <p style="color: var(--text-muted);">Data • Full-Time • London, UK</p>
                     </div>
-                    <a href="#apply" class="btn-primary" style="padding: 0.75rem 2rem;">Apply Now</a>
+                    <a href="404.html" class="btn-primary" style="padding: 0.75rem 2rem;">Apply Now</a>
                 </div>
 
             </div>
@@ -209,7 +197,7 @@
             <div class="cards-grid" style="margin-top: 4rem;">
                 <div class="card glass-panel" style="text-align: left;">
                     <div style="color: var(--primary-blue); font-size: 2rem; margin-bottom: 1rem;">"</div>
-                    <p style="font-style: italic; margin-bottom: 2rem;">"Joining HrHub was the best career decision I've made. The culture of continuous learning and support allows me to push boundaries and truly innovate."</p>
+                    <p style="font-style: italic; margin-bottom: 2rem;">"Joining Stackly was the best career decision I've made. The culture of continuous learning and support allows me to push boundaries and truly innovate."</p>
                     <div style="display: flex; align-items: center; gap: 1rem;">
                         <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=100&q=80" alt="Sarah J." style="width: 50px; height: 50px; border-radius: 50%;">
                         <div>
@@ -248,14 +236,14 @@
             <div class="container">
                 <div class="footer-grid">
                     <div class="footer-brand">
-                        <div class="footer-logo">
-                            <img src="logo_0020.webp" alt="HrHub Logo" style="height: 48px; width: auto; object-fit: contain;">
-                        </div>
+                        <a href="404.html" class="footer-logo" style="text-decoration:none;">
+                            <img src="logo_0020.webp" alt="Stackly Logo" style="height: 48px; width: auto; object-fit: contain;">
+                        </a>
                         <p class="footer-desc">Building the future of human resources, one line of code at a time. Join us on our mission to change how the world works.</p>
                         <div class="social-links">
-                            <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
-                            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
-                            <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+                            <a href="404.html" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+                            <a href="404.html" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                            <a href="404.html" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
                         </div>
                     </div>
                     
@@ -271,9 +259,9 @@
                     <div class="footer-links-group">
                         <h4>Careers</h4>
                         <a href="careers.html#open-positions">Open Roles</a>
-                        <a href="#">Internships</a>
-                        <a href="careers.html#culture">Life at HrHub</a>
-                        <a href="#">Benefits</a>
+                        <a href="404.html">Internships</a>
+                        <a href="careers.html#culture">Life at Stackly</a>
+                        <a href="404.html">Benefits</a>
                     </div>
 
                     <div class="footer-newsletter">
@@ -287,20 +275,28 @@
                 </div>
                 
                 <div class="footer-legal">
-                    <p class="copyright">© 2026 HrHub Inc. All rights reserved.</p>
+                    <p class="copyright">© 2026 Stackly Inc. All rights reserved.</p>
                     <div class="legal-links">
-                        <a href="#">Privacy Policy</a>
-                        <a href="#">Terms of Service</a>
-                        <a href="#">Cookie Policy</a>
+                        <a href="404.html">Privacy Policy</a>
+                        <a href="404.html">Terms of Service</a>
+                        <a href="404.html">Cookie Policy</a>
                     </div>
                 </div>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=4"></script>
 </body>
 </html>
+
+
+
+
+
+
+
+
 
 
 

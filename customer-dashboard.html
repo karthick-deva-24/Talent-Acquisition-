@@ -3,19 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Customer Dashboard | HrHub</title>
+    <title>Customer Dashboard | Stackly</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body class="dashboard-body">
     <div class="dashboard-layout">
         <aside class="dashboard-sidebar">
-            <div class="sidebar-logo" style="display:flex; align-items:center;"><img src="logo_0020.webp" alt="HrHub Logo" style="height: 48px; width: auto; object-fit: contain;"></div>
+            <div class="sidebar-logo" style="display:flex; align-items:center; justify-content: space-between;">
+                <img src="logo_0020.webp" alt="Stackly Logo" style="height: 48px; width: auto; object-fit: contain;">
+                <button class="close-sidebar-btn" style="background:transparent; border:none; color:white; cursor:pointer; display:none;" onclick="document.querySelector('.dashboard-sidebar').classList.remove('active')">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
             <nav class="sidebar-nav">
                 <a href="#" class="sidebar-link active" data-target="section-profile">My Profile</a>
                 <a href="#" class="sidebar-link" data-target="section-applications">Applications</a>
                 <a href="#" class="sidebar-link" data-target="section-messages">Messages</a>
-                <a href="login.html" class="sidebar-link">Logout</a>
+                <a href="login.html" class="btn-primary sidebar-link" style="margin-top: 1rem; text-align: center; justify-content: center; width: 100%;">Logout</a>
             </nav>
         </aside>
         <main class="dashboard-main">
@@ -26,7 +32,13 @@
                     </button>
                     <h2>Welcome, Customer</h2>
                 </div>
-                <button class="btn-primary">Upload Resume</button>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div style="text-align: right; display: flex; flex-direction: column; justify-content: center;">
+                        <span id="display-user-email" style="font-weight: 600; color: white; font-size: 0.95rem; line-height: 1.2;">user@example.com</span>
+                        <span id="display-user-role" style="font-size: 0.75rem; color: var(--text-muted); text-transform: capitalize; line-height: 1.2;">Customer</span>
+                    </div>
+                    <button class="btn-primary" onclick="window.location.href='404.html'">Upload Resume</button>
+                </div>
             </header>
             <div class="dashboard-content">
                 
@@ -64,7 +76,25 @@
                                     <input type="text" placeholder="e.g. Senior Frontend Developer">
                                 </div>
                             </div>
-                            <button type="button" class="btn-primary">Update Profile</button>
+                            <button type="submit" class=""></button>
+                        </form>
+                    </div>
+
+                    <div class="panel-form" style="margin-top: 2rem;">
+                        <h3>Notification Preferences</h3>
+                        <form>
+                            <div style="display: flex; flex-direction: column; gap: 1rem;">
+                                <label style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-main);">
+                                    <input type="checkbox" checked> Receive email alerts for new job matches
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-main);">
+                                    <input type="checkbox" checked> Receive SMS notifications for interview updates
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-main);">
+                                    <input type="checkbox"> Subscribe to monthly newsletter
+                                </label>
+                            </div>
+                            <button type="button" class="btn-secondary" style="margin-top: 1.5rem;">Save Preferences</button>
                         </form>
                     </div>
                 </div>
@@ -100,14 +130,14 @@
                                     <td>Remote (US/Canada)</td>
                                     <td>Aug 10, 2026</td>
                                     <td><span class="status-badge review">Under Review</span></td>
-                                    <td><button class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Withdraw</button></td>
+                                    <td><button class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;" onclick="window.location.href='404.html'">Withdraw</button></td>
                                 </tr>
                                 <tr>
                                     <td>Product Designer</td>
                                     <td>New York / Hybrid</td>
                                     <td>Aug 05, 2026</td>
                                     <td><span class="status-badge approved">Interviewing</span></td>
-                                    <td><button class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Details</button></td>
+                                    <td><button class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;" onclick="window.location.href='404.html'">Details</button></td>
                                 </tr>
                             </tbody>
                         </table>
@@ -129,7 +159,35 @@
                                     <td>Growth Marketing Lead</td>
                                     <td>Marketing</td>
                                     <td><span style="color: #10b981; font-weight: 600;">92% Match</span></td>
-                                    <td><button class="btn-primary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Quick Apply</button></td>
+                                    <td><button onclick="window.location.href='404.html'" class="btn-primary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Quick Apply</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="dashboard-table-container" style="margin-top: 2rem;">
+                        <h3>Saved Jobs</h3>
+                        <table class="dashboard-table">
+                            <thead>
+                                <tr>
+                                    <th>Role</th>
+                                    <th>Company</th>
+                                    <th>Date Saved</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Frontend Architect</td>
+                                    <td>FinTech Global</td>
+                                    <td>Aug 18, 2026</td>
+                                    <td><button onclick="window.location.href='404.html'" class="btn-primary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Apply Now</button></td>
+                                </tr>
+                                <tr>
+                                    <td>UI/UX Lead</td>
+                                    <td>Creative Studios</td>
+                                    <td>Aug 16, 2026</td>
+                                    <td><button onclick="window.location.href='404.html'" class="btn-primary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Apply Now</button></td>
                                 </tr>
                             </tbody>
                         </table>
@@ -179,9 +237,16 @@
             </div>
         </main>
     </div>
-    <script src="script.js"></script>
+    <script src="script.js?v=4"></script>
 </body>
 </html>
+
+
+
+
+
+
+
 
 
 

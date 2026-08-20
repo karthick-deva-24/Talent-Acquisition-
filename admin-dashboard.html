@@ -3,19 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Dashboard | HrHub</title>
+    <title>Admin Dashboard | Stackly</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body class="dashboard-body">
     <div class="dashboard-layout">
         <aside class="dashboard-sidebar">
-            <div class="sidebar-logo" style="display:flex; align-items:center;"><img src="logo_0020.webp" alt="HrHub Logo" style="height: 48px; width: auto; object-fit: contain;"></div>
+            <div class="sidebar-logo" style="display:flex; align-items:center; justify-content: space-between;">
+                <img src="logo_0020.webp" alt="Stackly Logo" style="height: 48px; width: auto; object-fit: contain;">
+                <button class="close-sidebar-btn" style="background:transparent; border:none; color:white; cursor:pointer; display:none;" onclick="document.querySelector('.dashboard-sidebar').classList.remove('active')">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
             <nav class="sidebar-nav">
                 <a href="#" class="sidebar-link active" data-target="section-overview">Overview</a>
                 <a href="#" class="sidebar-link" data-target="section-users">Users</a>
                 <a href="#" class="sidebar-link" data-target="section-settings">Settings</a>
-                <a href="login.html" class="sidebar-link">Logout</a>
+                <a href="login.html" class="btn-primary sidebar-link" style="margin-top: 1rem; text-align: center; justify-content: center; width: 100%;">Logout</a>
             </nav>
         </aside>
         <main class="dashboard-main">
@@ -26,7 +32,13 @@
                     </button>
                     <h2>Welcome, Admin</h2>
                 </div>
-                <button class="btn-primary">Create Report</button>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div style="text-align: right; display: flex; flex-direction: column; justify-content: center;">
+                        <span id="display-user-email" style="font-weight: 600; color: white; font-size: 0.95rem; line-height: 1.2;">admin@stackly.com</span>
+                        <span id="display-user-role" style="font-size: 0.75rem; color: var(--text-muted); text-transform: capitalize; line-height: 1.2;">Admin</span>
+                    </div>
+                    <button class="btn-primary" onclick="window.location.href='404.html'">Create Report</button>
+                </div>
             </header>
             <div class="dashboard-content">
                 
@@ -44,6 +56,14 @@
                         <div class="stat-card">
                             <h3>Pending Applications</h3>
                             <div class="value">156</div>
+                        </div>
+                        <div class="stat-card">
+                            <h3>Interviews This Week</h3>
+                            <div class="value">42</div>
+                        </div>
+                        <div class="stat-card">
+                            <h3>Total Hires</h3>
+                            <div class="value">89</div>
                         </div>
                     </div>
 
@@ -91,12 +111,45 @@
                             </tbody>
                         </table>
                     </div>
+
+                    <div class="dashboard-table-container" style="margin-top: 2rem;">
+                        <h3>Recent Activities</h3>
+                        <table class="dashboard-table">
+                            <thead>
+                                <tr>
+                                    <th>Admin</th>
+                                    <th>Action</th>
+                                    <th>Time</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Sam Chen</td>
+                                    <td>Approved job posting for Backend Engineer</td>
+                                    <td>10 mins ago</td>
+                                </tr>
+                                <tr>
+                                    <td>Jessica Taylor</td>
+                                    <td>Scheduled interview with Sarah Jenkins</td>
+                                    <td>1 hour ago</td>
+                                </tr>
+                                <tr>
+                                    <td>System</td>
+                                    <td>Automated weekly backup completed</td>
+                                    <td>3 hours ago</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
                 </div>
 
                 <!-- Users Tab -->
                 <div id="section-users" class="tab-section">
                     <div class="dashboard-table-container">
-                        <h3>Platform Users</h3>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Platform Users</h3>
+                            <button class="btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;"><i class="fa-solid fa-plus"></i> Add User</button>
+                        </div>
                         <table class="dashboard-table">
                             <thead>
                                 <tr>
@@ -135,11 +188,11 @@
                             <div class="form-grid">
                                 <div class="form-group">
                                     <label>Company Name</label>
-                                    <input type="text" value="HrHub Inc.">
+                                    <input type="text" value="Stackly Inc.">
                                 </div>
                                 <div class="form-group">
                                     <label>Support Email</label>
-                                    <input type="email" value="support@hrhub.com">
+                                    <input type="email" value="support@Stackly.com">
                                 </div>
                                 <div class="form-group full">
                                     <label>Maintenance Mode</label>
@@ -149,7 +202,7 @@
                                     </select>
                                 </div>
                             </div>
-                            <button type="button" class="btn-primary">Save Configuration</button>
+                            <button type="submit" class=""></button>
                         </form>
                     </div>
                 </div>
@@ -157,9 +210,16 @@
             </div>
         </main>
     </div>
-    <script src="script.js"></script>
+    <script src="script.js?v=4"></script>
 </body>
 </html>
+
+
+
+
+
+
+
 
 
 

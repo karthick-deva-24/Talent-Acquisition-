@@ -14,7 +14,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
     if (mobileMenuBtn) {
         mobileMenuBtn.addEventListener('click', () => {
-            document.body.classList.toggle('mobile-menu-open');
+            const isOpen = document.body.classList.toggle('mobile-menu-open');
+            document.documentElement.classList.toggle('mobile-menu-open', isOpen);
+            if (isOpen) {
+                mobileMenuBtn.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>';
+            } else {
+                mobileMenuBtn.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>';
+            }
         });
     }
 
@@ -47,6 +53,16 @@ document.addEventListener('DOMContentLoaded', () => {
             
             const targetElement = document.querySelector(targetId);
             if (targetElement) {
+                // Close mobile menu if open
+                if (document.body.classList.contains('mobile-menu-open')) {
+                    document.body.classList.remove('mobile-menu-open');
+                    document.documentElement.classList.remove('mobile-menu-open');
+                    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+                    if (mobileMenuBtn) {
+                        mobileMenuBtn.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>';
+                    }
+                }
+                
                 targetElement.scrollIntoView({
                     behavior: 'smooth',
                     block: 'start'
@@ -178,6 +194,9 @@ document.addEventListener('DOMContentLoaded', () => {
                     window.location.href = 'login.html';
                 } else if (isLoginPage) {
                     const roleSelect = form.querySelector('#role');
+                    const emailInput = form.querySelector('#email');
+                    if (emailInput) localStorage.setItem('userEmail', emailInput.value);
+                    if (roleSelect) localStorage.setItem('userRole', roleSelect.value);
                     if (roleSelect && roleSelect.value === 'admin') {
                         window.location.href = 'admin-dashboard.html';
                     } else {
@@ -240,6 +259,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Global Link and Button Redirection to 404
+
     const allClickables = document.querySelectorAll('a, button');
     allClickables.forEach(el => {
         if (el.tagName === 'BUTTON' && el.type === 'submit') return;
@@ -253,10 +273,28 @@ document.addEventListener('DOMContentLoaded', () => {
             if (isDashboard && inSidebar) return;
             if (isAuthPage) return;
             if (inNav || inFooter) return;
+            if (el.classList.contains('error-btn')) return;
 
-            // Otherwise, redirect to 404
+            const href = el.getAttribute('href');
+            // If it's a real link (not empty, not just #, and not javascript), let it behave normally
+            if (href && href !== '#' && !href.startsWith('javascript:')) return;
+
+            // Otherwise, for dead links or buttons, redirect to 404
             e.preventDefault();
             window.location.href = '404.html';
         });
     });
 });
+
+
+
+    // Populate User Details in Dashboard Header
+    if (isDashboard) {
+        const email = localStorage.getItem('userEmail') || 'user@example.com';
+        const role = localStorage.getItem('userRole') || 'User';
+        const emailDisplay = document.getElementById('display-user-email');
+        const roleDisplay = document.getElementById('display-user-role');
+        if (emailDisplay) emailDisplay.textContent = email;
+        if (roleDisplay) roleDisplay.textContent = role;
+    }
+
